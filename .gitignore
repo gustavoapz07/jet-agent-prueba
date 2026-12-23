@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+panel/.dev.vars
+*.local.json
+panel/dist/

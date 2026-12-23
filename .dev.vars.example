@@ -1,0 +1,2 @@
+# Los secretos que pide el botón de Cloudflare al instalar. Para probar en local usa test/dev.vars.ejemplo.
+CLAVE_PANEL=
